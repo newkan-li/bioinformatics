@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1f5c8b">
+<title>使用指南 & 复试方案 · 生物信息学</title>
+<link rel="stylesheet" href="assets/style.css?v=20261016g">
+<script src="assets/theme.js?v=20261016g"></script>
+<style>
+.gsec{margin:16px 0}
+.gsec h2{font-size:18px;color:var(--blue);border-left:5px solid var(--acc);padding-left:10px;margin:22px 0 10px}
+.gstep{display:flex;gap:10px;align-items:flex-start;margin:9px 0}
+.gstep .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.gstep .t{font-size:13.4px;line-height:1.8}
+.gstep .t b{color:var(--blue)}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.gbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.gbox h3{margin:0 0 6px;color:var(--blue);font-size:14.5px}
+.gbox ul{margin:.2em 0;padding-left:18px;font-size:13px;line-height:1.85;color:#33465c}
+table.gt{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+table.gt th,table.gt td{border:1px solid var(--line);padding:6px 9px;text-align:left}
+table.gt th{background:#f2f7fc;color:var(--blue)}
+table.gt td.num{text-align:right;white-space:nowrap}
+.chk{list-style:none;padding-left:0;font-size:13.2px;line-height:2}
+.chk li:before{content:"☐ ";color:var(--blue)}
+.warnbox{background:#fff8e8;border:1px solid #f0d9a8;color:#5a4a1a;border-radius:10px;padding:10px 14px;font-size:13px;line-height:1.8}
+html[data-theme="dark"] .gbox{background:#1b2531;border-color:#2c3a4a}
+html[data-theme="dark"] .gbox ul{color:#c9d6e2}
+html[data-theme="dark"] table.gt th{background:#22303d;color:#8fc0e6}
+html[data-theme="dark"] .warnbox{background:#2a2414;border-color:#4a3f1c;color:#e8d49a}
+@media print{.noprint{display:none!important}.wrap{max-width:none}}
+</style>
+</head>
+<body data-page="guide">
+<div class="wrap" style="max-width:1020px">
+  <header class="top">
+    <h1>🧭 使用指南 &amp; 复试备考方案</h1>
+    <p>陈铭《生物信息学》第三版 · 14 章 / 350 页讲义 / 658 题 ｜ 面向 0710J7 生物信息学复试</p>
+  </header>
+  <p class="noprint"><a class="navbtn" style="display:inline-block;width:auto;margin:4px 6px 4px 0" href="index.html">← 返回首页</a>
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 6px 4px 0" href="kaodian.html">🎯 考点索引</a>
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 6px 4px 0" href="algexam.html">🧮 算法专项卷</a>
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 6px 4px 0" href="python-env.html">🐍 Python 环境</a>
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 6px 4px 0" href="#" onclick="window.print();return false">🖨 打印本页</a></p>
+
+  <div class="warnbox"><b>一句话：</b>先按<b>章</b>把讲义读透（对着「考点索引」抓重点），再用<b>本页自测 + 章末题</b>巩固；算法/编程页按「原理 → 公式 → 流程图 → 代码 → Python 单步调试」五步走；最后用专项卷和错题本冲刺。</div>
+
+  <div class="gsec">
+    <h2>一、这个网站有什么（功能地图）</h2>
+    <div class="ggrid">
+      <div class="gbox"><h3>📖 逐页讲义</h3><ul><li>14 章、350 页教材页讲义</li><li>每页：原页图 + 讲解 + 要点 + 考点/易错点 + 闪卡 + 本页自测</li></ul></div>
+      <div class="gbox"><h3>📝 题库</h3><ul><li>每章 47 题：选择/判断/填空/简答/论述/名解</li><li>模拟测验、错题本、间隔复习</li></ul></div>
+      <div class="gbox"><h3>🧮 算法 / 编程</h3><ul><li>算法原理、数学公式(KaTeX)、流程图(Mermaid)</li><li>代码(标注语言) + Python 学习版(环境/逐行/单步调试/输出)</li></ul></div>
+      <div class="gbox"><h3>🎯 复习工具</h3><ul><li>考点索引 288 条、算法原理速查、公式速查 143 条</li><li>流程图总览 106 张、示例脚本 106 段、Python 环境手册</li></ul></div>
+    </div>
+  </div>
+
+  <div class="gsec">
+    <h2>二、3 分钟上手（学习闭环）</h2>
+    <div class="gstep"><div class="n">1</div><div class="t"><b>先看考点索引</b>：打开 <a href="kaodian.html">🎯 考点索引</a>，按「必背 / 高频 / 了解」确定每章重点，再进对应章。</div></div>
+    <div class="gstep"><div class="n">2</div><div class="t"><b>读讲义 + 本页自测</b>：在章节页逐页看「讲解 / 本页要点 / 考点易错点」，做完每页的「本页自测」。</div></div>
+    <div class="gstep"><div class="n">3</div><div class="t"><b>做章末题</b>：每章 47 题，先做后看答案；错题自动进 <a href="wrong.html">错题本</a>，可看「上次作答（你选 X）」并重做。</div></div>
+    <div class="gstep"><div class="n">4</div><div class="t"><b>算法页五步走</b>：原理 → 公式 → 流程图 → 代码 → 打开「🐍 Python 学习版」按环境/逐行/单步调试跑通。</div></div>
+    <div class="gstep"><div class="n">5</div><div class="t"><b>每日复习</b>：<a href="review.html">🔁 今日复习</a> + <a href="flashcards.html">🃏 闪卡</a>；每周看统计，冲刺用 <a href="exam.html">📝 模拟测验</a> 与 <a href="algexam.html">🧮 算法专项卷</a>。</div></div>
+  </div>
+
+  <div class="gsec">
+    <h2>三、三轮复习计划</h2>
+    <div class="ggrid">
+      <div class="gbox"><h3>第一轮：逐章打基础</h3><ul><li>按 14 章顺序读讲义 + 本页自测</li><li>每章做完 47 题，错题当天处理</li><li>目标：本页自测正确率 ≥80%</li></ul></div>
+      <div class="gbox"><h3>第二轮：算法/编程强化</h3><ul><li>用「算法原理速查表 / 公式速查表 / 流程图总览」串算法</li><li>打开示例脚本，逐段跑 Python 学习版</li><li>做「算法/编程专项卷」，正确率 ≥80%</li></ul></div>
+      <div class="gbox"><h3>第三轮：冲刺</h3><ul><li>只看考点索引 + 错题本 + 术语表</li><li>限时模拟测验，训练答题速度</li><li>面试：能讲清 3–5 个核心算法与流程</li></ul></div>
+    </div>
+  </div>
+
+  <div class="gsec">
+    <h2>四、复试怎么准备（专业课 / 英语 / 面试）</h2>
+    <table class="gt">
+      <thead><tr><th>环节</th><th>考什么</th><th>怎么用本站</th></tr></thead>
+      <tbody>
+        <tr><td>专业课（笔试/上机）</td><td>生物信息学概念、数据库、序列比对、算法、编程基础</td><td>逐页讲义 + 章末题 + 算法专项卷 + 考点索引</td></tr>
+        <tr><td>专业面试</td><td>讲清原理、项目/毕设、为什么读生信</td><td>用「算法原理 + 流程图」练习口头复述；准备 2–3 个项目</td></tr>
+        <tr><td>英语口语/听力</td><td>自我介绍、专业英语</td><td>准备 1–2 分钟英文自我介绍；用英文说清一个算法（如 BLAST）</td></tr>
+        <tr><td>综合面试</td><td>科研潜力、逻辑表达、规划</td><td>结合学院方向（智能计算医学、AI+组学）准备</td></tr>
+      </tbody>
+    </table>
+    <div class="warnbox"><b>提醒：</b>首师大 027003 生物信息学「不指定参考书目」，更看重基础与综合能力；015012 指定陈铭《生物信息学》第三版。复试形式与分值以当年《复试录取办法/细则》为准。</div>
+  </div>
+
+  <div class="gsec">
+    <h2>五、算法 / 编程页怎么学（五步法）</h2>
+    <div class="gstep"><div class="n">1</div><div class="t"><b>读原理</b>：看「📖 算法/方法原理」，弄清它解决什么问题、核心思想、步骤、复杂度。</div></div>
+    <div class="gstep"><div class="n">2</div><div class="t"><b>看公式</b>：对照「∑ 数学公式」，把符号含义弄明白（递推式/概率式/复杂度）。</div></div>
+    <div class="gstep"><div class="n">3</div><div class="t"><b>看流程图</b>：用「🧭 算法流程图」把步骤和判断分支串起来，尝试合上书自己画一遍。</div></div>
+    <div class="gstep"><div class="n">4</div><div class="t"><b>读代码</b>：注意代码标注的语言；对照 <a href="scripts.html">💾 示例脚本合集</a> 的「运行与调试」。</div></div>
+    <div class="gstep"><div class="n">5</div><div class="t"><b>跑 Python 学习版</b>：按「环境与依赖 → 运行命令 → 逐行讲解 → 单步调试 → 预期输出」实际跑通；环境不会装就看 <a href="python-env.html">🐍 Python 环境手册</a>。</div></div>
+  </div>
+
+  <div class="gsec">
+    <h2>六、每天 / 每周怎么用</h2>
+    <div class="ggrid">
+      <div class="gbox"><h3>每天（60–90 分钟）</h3><ul><li>精读 1–2 节讲义 + 本页自测（40 分钟）</li><li>章末题/错题重做（20 分钟）</li><li>今日复习 + 闪卡（10 分钟）</li></ul></div>
+      <div class="gbox"><h3>每周（周末 1.5–2 小时）</h3><ul><li>清错题本；看正确率最低的章</li><li>做 1 次算法专项卷或模拟测验</li><li>用速查表复述本周算法（原理+流程）</li></ul></div>
+    </div>
+  </div>
+
+  <div class="gsec">
+    <h2>七、常见问题 / 误区</h2>
+    <ul class="chk">
+      <li>只收藏不读 → 按「考点索引」从必背开始，逐章推进。</li>
+      <li>只背概念不动手 → 算法要能画流程图、写伪代码、说复杂度。</li>
+      <li>代码只看不跑 → 至少把重点算法用 Python 学习版跑通一次。</li>
+      <li>错题只看答案 → 要能说出错误原因，并重做一次。</li>
+      <li>面试只背定义 → 结合项目/例子讲“为什么、怎么做、有什么问题”。</li>
+    </ul>
+  </div>
+
+  <p class="noprint" style="margin-top:16px">
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 8px 4px 0" href="kaodian.html">从考点索引开始 →</a>
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 8px 4px 0" href="ch01.html">进入第一章 →</a>
+    <a class="navbtn" style="display:inline-block;width:auto;margin:4px 8px 4px 0" href="algexam.html">算法/编程专项卷 →</a>
+  </p>
+  <footer>仅供个人学习使用 · 复试形式与分值以报考院校当年细则为准</footer>
+</div>
+</body>
+</html>
