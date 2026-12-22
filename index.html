@@ -101,6 +101,6 @@ body.locked{overflow:hidden}
   form.addEventListener("submit",function(e){e.preventDefault();err.textContent="";if(!window.crypto||!crypto.subtle){err.textContent="当前环境不支持加密校验，请用 localhost 或 https 打开。";return;}if(!pw.value){err.textContent="请输入密码";return;}btn.disabled=true;btn.textContent="验证中…";derive(pw.value).then(function(got){if(bytesEqual(got,b64(DK_B64))){sessionStorage.setItem(KEY,"1");unlock();}else{err.textContent="密码错误，请重试";pw.value="";pw.focus();}btn.disabled=false;btn.textContent="进入";}).catch(function(){err.textContent="验证失败，请重试";btn.disabled=false;btn.textContent="进入";});});
 })();
 </script>
-<script src="assets/eml-report.js?v=20261224"></script>
+<script src="assets/eml-report.js?v=20261225"></script>
 </body>
 </html>
